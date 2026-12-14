@@ -1,14 +1,14 @@
 {
-  "versionCode": 32,
-  "versionName": "2.0.12",
+  "versionCode": 41,
+  "versionName": "2.1.8",
   "minSupportedVersionCode": 1,
   "forceUpdate": false,
-  "changelog": "璃瞳 LumiIris v2.0.12 正式版（国内天翼云盘访问码：9tv6）\n本次正式版带来多图精准拆对重构、78.7% 安装包瘦身及工作台高效排版升级：\n• 【PNG 多图自动拆分与配对重构】新增外围洪水填充保护眼球内部白色高光不被拆裂、严控底部/侧边零星碎块误吸、清理离群大小差异并补全漏配眼珠；多图弹窗补充未自动配对数量提示\n• 【安装包体积从 114.1 MB 降至 24.27 MB】首次开启 R8 代码与资源深度压缩并剔除冗余依赖与模拟器架构，下载安装快得多（与 v2.0.11 签名一致，可直接覆盖升级）\n• 【排版工作台四大效率新功能】新增顶部 20 步撤销/重做、多页整套一键批量导出全部 PNG 到相册、50mm 实寸防缩印打印校验尺，以及衍生弹窗「同款多尺寸」快速混排\n• 【国内更新加速与空间管理】GitHub 更新拉取优先走 jsDelivr CDN 并保留多级回退；App 启动自动清理过期旧缓存；设置页新增空间占用分类统计、一键清缓存及已保存工程重命名/删除",
-  "apkUrl": "https://github.com/SuRanHF/lumiiris-releases/releases/download/v2.0.12/LumiIris-v2.0.12.apk",
-  "fallbackApkUrl": "https://ghfast.top/https://github.com/SuRanHF/lumiiris-releases/releases/download/v2.0.12/LumiIris-v2.0.12.apk",
+  "changelog": "璃瞳 LumiIris v2.1.8 正式版（全面对齐电脑版 EXE 功能 + 新工作台 + 快速调序 + 同色系分组）\n本次正式版汇集自 v2.0.12 以来的全部核心升级（包体仅 24.77 MB，签名一致可直接覆盖升级）：\n• 【导入自动分组与颜色分组 1:1 对齐电脑版】修复单张多眼大图拆分后拆碎成几十组的问题，同一批拆图稳稳归为 1 组；多图连续导入改为单次原子批处理；拆图内置外环虹膜 LAB/HSV 同色系识别（自动聚拢素眼+桃心纵向 2×2 与横向相邻同色对并打上「色组 1 / 色组 2…」色标）；分区色块/上下分区同色紧贴+异色留宽过道，跨组同色同直径自动并组，混排模式按同色聚合；分组面板新增「绑同色组」多选绑定及点击色标解绑/拆组\n• 【画布长按拖拽 + 「123 调序」编号快速重排板】画布支持 0.22 秒长按实时让位拖拽，顶栏一键切换「↳ 插队 / ⇄ 互换」与「单对 / 整款」（整款绝不劈裂目标款并高亮全部落位与 ×N 份数）；点左上角「123序」或分组面板「123 调序」可进 4 列编号卡片板，支持点选互换（1 2 3 4 秒变 3 2 1 4）、点选插队、依次点排与一键反转\n• 【全面复刻电脑版生产工具链】新增常驻眼珠库（常用套系一键存入随取）、单款与整组铺满权重独立调节、极速多尺寸队列批量出图、左右眼独立分图、分区标注（可拖拽微调）、同心眼底垫片、2400 DPI 与 Photoshop 级重采样、真 CMYK/8 & RGB/8 分层 PSD 导出、自定义文件名模板与 .lumiiris 工程包互通\n• 【全新精简工作台 + 四套实时布局切换】高画布占比轻盈界面，支持经典 / 方案 A / 方案 B / 方案 C 四套工作台布局与 Cupertino / Miuix / Liquid Glass / Material 3 Expressive 风格及自定义主题色板自由组合，全布局支持顶栏一键「排好」",
+  "apkUrl": "https://github.com/SuRanHF/lumiiris-releases/releases/download/v2.1.8/LumiIris-v2.1.8.apk",
+  "fallbackApkUrl": "https://ghfast.top/https://github.com/SuRanHF/lumiiris-releases/releases/download/v2.1.8/LumiIris-v2.1.8.apk",
   "externalPageUrl": "https://cloud.189.cn/web/share?code=NRfquinUjm6r",
   "accessCode": "9tv6",
-  "sha256": "9381d40e37941ca1a4f05f726060100eb1c08e41ff0e61222d5e077b8b769423",
-  "fileSizeBytes": 25448282,
-  "publishedAt": "2026-12-06T01:16:00+08:00"
+  "sha256": "f5e4c254a6ae726134d1a26a1f60dc7eb2ebcac9b2e825299a4a72a580c7b01e",
+  "fileSizeBytes": 25972570,
+  "publishedAt": "2026-12-14T12:18:00+08:00"
 }
